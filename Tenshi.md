@@ -1,5 +1,5 @@
 Tenshi Community Game Server
-####
+====
 
 Information on game servers for the Tenshi Community.
 
